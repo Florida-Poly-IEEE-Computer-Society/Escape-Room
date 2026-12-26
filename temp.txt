@@ -1,0 +1,39 @@
+Module 1
+ESP32
+2 LED (red)
+2 LED (green)
+2 220Ω resistors
+2 100Ω resistors
+4 1kΩ resistor
+DFPlayer Pro
+Speaker
+
+Module 2
+ESP32
+4 LED (green)
+4 100Ω resistors
+RFID Reader
+DFPlayer Pro
+Speaker
+
+
+
+15 I/O
+4 IN
+
+2 UART
+8 IN
+8 OUT
+18
+
+2 UART
+5 SPI
+4 OUT
+11
+
+
+
+DFPlayer Pro	RX2, TX2
+LEDs		18, 19, 21, 22
+Resistors	13, 14, 27, 26
+CablesOUT	23, 25, 33, 32
